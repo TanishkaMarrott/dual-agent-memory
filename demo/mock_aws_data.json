@@ -1,0 +1,120 @@
+{
+  "ec2": [
+    {
+      "resource_id": "i-0abc123def456001",
+      "resource_type": "ec2",
+      "region": "us-east-1",
+      "state": "running",
+      "monthly_cost_usd": 70.0,
+      "last_used": "2026-01-10T08:00:00",
+      "tags": {"Name": "prod-web-server", "Environment": "production"},
+      "metadata": {"instance_type": "m5.large"}
+    },
+    {
+      "resource_id": "i-0abc123def456002",
+      "resource_type": "ec2",
+      "region": "us-east-1",
+      "state": "stopped",
+      "monthly_cost_usd": 0.0,
+      "last_used": "2025-11-01T12:00:00",
+      "tags": {"Name": "dev-test-box", "Environment": "dev"},
+      "metadata": {"instance_type": "t3.medium"}
+    },
+    {
+      "resource_id": "i-0abc123def456003",
+      "resource_type": "ec2",
+      "region": "us-east-1",
+      "state": "running",
+      "monthly_cost_usd": 140.0,
+      "last_used": "2026-04-15T10:00:00",
+      "tags": {"Name": "ml-training-node", "Environment": "staging"},
+      "metadata": {"instance_type": "m5.xlarge"}
+    }
+  ],
+  "s3": [
+    {
+      "resource_id": "my-app-logs-bucket-2024",
+      "resource_type": "s3",
+      "region": "us-east-1",
+      "state": "available",
+      "monthly_cost_usd": 18.40,
+      "last_used": "2026-04-10T00:00:00",
+      "tags": {},
+      "metadata": {"size_gb": 800.0}
+    },
+    {
+      "resource_id": "old-backup-archive-2023",
+      "resource_type": "s3",
+      "region": "us-east-1",
+      "state": "available",
+      "monthly_cost_usd": 5.75,
+      "last_used": "2023-12-31T00:00:00",
+      "tags": {"Purpose": "backup"},
+      "metadata": {"size_gb": 250.0}
+    },
+    {
+      "resource_id": "temp-data-uploads",
+      "resource_type": "s3",
+      "region": "us-east-1",
+      "state": "available",
+      "monthly_cost_usd": 0.46,
+      "last_used": "2025-08-01T00:00:00",
+      "tags": {},
+      "metadata": {"size_gb": 20.0}
+    }
+  ],
+  "rds": [
+    {
+      "resource_id": "prod-postgres-main",
+      "resource_type": "rds",
+      "region": "us-east-1",
+      "state": "running",
+      "monthly_cost_usd": 180.0,
+      "last_used": "2026-04-17T06:00:00",
+      "tags": {"Environment": "production"},
+      "metadata": {"engine": "postgres", "class": "db.r5.large"}
+    },
+    {
+      "resource_id": "dev-mysql-test",
+      "resource_type": "rds",
+      "region": "us-east-1",
+      "state": "stopped",
+      "monthly_cost_usd": 0.0,
+      "last_used": "2025-10-15T00:00:00",
+      "tags": {"Environment": "dev"},
+      "metadata": {"engine": "mysql", "class": "db.t3.small"}
+    }
+  ],
+  "lambda": [
+    {
+      "resource_id": "image-resize-processor",
+      "resource_type": "lambda",
+      "region": "us-east-1",
+      "state": "running",
+      "monthly_cost_usd": 3.20,
+      "last_used": "2026-04-17T05:55:00",
+      "tags": {},
+      "metadata": {"runtime": "python3.12", "invocations_30d": 16000}
+    },
+    {
+      "resource_id": "weekly-report-generator",
+      "resource_type": "lambda",
+      "region": "us-east-1",
+      "state": "idle",
+      "monthly_cost_usd": 0.0,
+      "last_used": "2025-09-01T00:00:00",
+      "tags": {},
+      "metadata": {"runtime": "python3.9", "invocations_30d": 0}
+    },
+    {
+      "resource_id": "slack-notifier-v1",
+      "resource_type": "lambda",
+      "region": "us-east-1",
+      "state": "idle",
+      "monthly_cost_usd": 0.0,
+      "last_used": "2025-07-20T00:00:00",
+      "tags": {},
+      "metadata": {"runtime": "nodejs18.x", "invocations_30d": 0}
+    }
+  ]
+}
